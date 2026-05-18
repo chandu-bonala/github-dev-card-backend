@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8' />
+  <meta name='viewport' content='width=device-width, initial-scale=1' />
+  <title>torvalds Dev Card</title>
+  <style>
+	:root { color-scheme: light dark; }
+	* { box-sizing: border-box; }
+	body {
+	  margin: 0;
+	  min-height: 100vh;
+	  display: grid;
+	  place-items: center;
+	  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+	  background: linear-gradient(135deg, #0b1020 0%, #111827 50%, #0f172a 100%);
+	  color: #f8fafc;
+	  padding: 24px;
+	}
+	.card {
+	  width: min(920px, 100%);
+	  background: rgba(15, 23, 42, 0.84);
+	  border: 1px solid rgba(148, 163, 184, 0.18);
+	  border-radius: 28px;
+	  padding: 28px;
+	  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+	  backdrop-filter: blur(18px);
+	}
+	.top { display: grid; grid-template-columns: 112px 1fr; gap: 24px; align-items: center; }
+	.avatar { width: 112px; height: 112px; border-radius: 28px; object-fit: cover; border: 2px solid rgba(255, 255, 255, 0.2); }
+	.eyebrow { color: #22c55e; text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; font-weight: 700; }
+	h1 { margin: 6px 0 8px; font-size: clamp(2rem, 5vw, 3.8rem); line-height: 1; }
+	.muted { color: #cbd5e1; }
+	.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 24px 0; }
+	.stat { background: rgba(148, 163, 184, 0.12); border-radius: 18px; padding: 16px; }
+	.stat strong { display: block; font-size: 28px; margin-bottom: 6px; }
+	.section { margin-top: 26px; }
+	.chip-wrap { display: flex; flex-wrap: wrap; gap: 10px; }
+	.chip { background: #22c55e; color: white; border-radius: 999px; padding: 10px 14px; font-weight: 600; font-size: 14px; }
+	.repo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+	.repo { text-decoration: none; color: inherit; background: rgba(148, 163, 184, 0.10); border-radius: 18px; padding: 16px; border: 1px solid rgba(148, 163, 184, 0.14); }
+	.repo-name { font-weight: 700; margin-bottom: 6px; }
+	.repo-desc { opacity: 0.9; font-size: 14px; line-height: 1.5; min-height: 42px; }
+	.repo-meta { margin-top: 12px; color: #94a3b8; font-size: 13px; }
+	@media (max-width: 720px) {
+	  .top, .grid, .repo-grid { grid-template-columns: 1fr; }
+	  .card { padding: 20px; }
+	}
+  </style>
+</head>
+<body>
+  <main class='card'>
+	<section class='top'>
+	  <img class='avatar' src='https://avatars.githubusercontent.com/u/1024025?v=4' alt='Linus Torvalds avatar' />
+	  <div>
+		<div class='eyebrow'>GitHub Dev Card</div>
+		<h1>Linus Torvalds</h1>
+		<div class='muted'>Practical builder</div>
+		<p class='muted'>GitHub profile summary</p>
+		<div class='muted'>Linux Foundation · Portland, OR</div>
+	  </div>
+	</section>
+
+	<section class='grid section'>
+	  <div class='stat'><strong>11</strong><span class='muted'>Public repos</span></div>
+	  <div class='stat'><strong>303274</strong><span class='muted'>Followers</span></div>
+	  <div class='stat'><strong>0</strong><span class='muted'>Following</span></div>
+	</section>
+
+	<section class='section'>
+	  <h2>Top Skills</h2>
+	  <div class='chip-wrap'><span class='chip'>C</span><span class='chip'>OpenSCAD</span></div>
+	</section>
+
+	<section class='section'>
+	  <h2>Top Repositories</h2>
+	  <div class='repo-grid'>
+		<a class='repo' href='https://github.com/torvalds/linux' target='_blank' rel='noreferrer'>
+			<div class='repo-name'>linux</div>
+			<div class='repo-desc'>Linux kernel source tree</div>
+			<div class='repo-meta'>⭐ 233493 · C</div>
+		</a>
+		
+		<a class='repo' href='https://github.com/torvalds/AudioNoise' target='_blank' rel='noreferrer'>
+			<div class='repo-name'>AudioNoise</div>
+			<div class='repo-desc'>Random digital audio effects</div>
+			<div class='repo-meta'>⭐ 4367 · C</div>
+		</a>
+		
+		<a class='repo' href='https://github.com/torvalds/uemacs' target='_blank' rel='noreferrer'>
+			<div class='repo-name'>uemacs</div>
+			<div class='repo-desc'>Random version of microemacs with my private modificatons</div>
+			<div class='repo-meta'>⭐ 2026 · C</div>
+		</a>
+		</div>
+	</section>
+
+	<section class='section'>
+	  <h2>Fun Fact</h2>
+	  <p class='muted'>Ships 11 public repos</p>
+	</section>
+  </main>
+</body>
+</html>
